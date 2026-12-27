@@ -1,0 +1,15 @@
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\bin\Debug\net11.0\Ecommerce.Application.deps.json
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\bin\Debug\net11.0\Ecommerce.Application.dll
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\bin\Debug\net11.0\Ecommerce.Application.pdb
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\bin\Debug\net11.0\Ecommerce.domain.dll
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\bin\Debug\net11.0\Ecommerce.domain.pdb
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.csproj.AssemblyReference.cache
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.AssemblyInfoInputs.cache
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.AssemblyInfo.cs
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerc.C5F54E74.Up2Date
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.dll
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\refint\Ecommerce.Application.dll
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\Ecommerce.Application.pdb
+C:\Users\Dima\Downloads\API Project\Ecommerce\Ecommerce.Application\obj\Debug\net11.0\ref\Ecommerce.Application.dll
